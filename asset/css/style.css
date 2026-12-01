@@ -58,9 +58,6 @@
  * @folder c_local/00_configuration
  * @file _index.sass 
  * @description  Loads all sass files or subdirectory indices in its directory. */
-/* @folder 10_layout/00_core
- * @file _index.sass 
- * @description  Loads all sass files or subdirectory indices in its directory. */
 /**
  * * @file
  * * General Configuration.
@@ -421,18 +418,6 @@
  * * Copy this file to your theme configuration folder of your local theme or component and adjust it _index file to import.
  * */
 /**
- * * @file _relative_value.sass
- * * @category 10_layout
- * * @group a_components
- * * @description Returns a value in the standardized site scale. Uses the modular scale SASS library. See https://www.modularscale.com
- * *
- * * @args  $factor: An integer corresponding to a step on the scale. Defaults to 0.
- * * @args  $base: The base unit (e.g. 1.5rem) to be evaluated. Defaults to $blh (from 00_layout_configuration)
- * * @args  $ratio: The ratio (with a denominator of 1) denoting the distance between steps on the scale.
- * *
- * * Note: if the $factor is set to null this function will return a 0 value (as a factor of “0” is the base point on the modular scale).
- * */
-/**
  * * @file _relative_duration.sass
  * * @category 50_animation
  * * @group a_components
@@ -488,8 +473,6 @@
 /* @file index.sass 
  * @description  Loads all sass files or subdirectory indices in its directory. */
 /* Sets standard viewport to the device-width */
-/* @file index.sass 
- * @description  Loads all sass files or subdirectory indices in its directory. */
 /** 
  * *  @file _proportional_thumbnail.sass 
  * *  @category 10_layout
@@ -506,8 +489,6 @@
  * *
  * *  NOTE: The element must have an explicit $width set as per proportional_height()
  * */
-/* @file index.sass 
- * @description  Loads all sass files or subdirectory indices in its directory. */
 /**
  * * @file _responsive_inset.sass
  * * @category 10_layout
@@ -519,8 +500,6 @@
  * @category 10_layout
  * @component 00_core
  * @description  Mixin to create a rudimentary grid. $wrap and $rows are legacy parameters.  */
-/* @file index.sass 
- * @description  Loads all sass files or subdirectory indices in its directory. */
 /**
  * *  @file Block Spacing Mixin
  * *  @group 10_layout
@@ -560,10 +539,6 @@
  * $max_viewport_width: Sets the upper bound breakpoint to stop scaling. E.g. map.get($breakpoints,'xxlrg') */
 /* @file index.sass 
  * @description  Loads all sass files or subdirectory indices in its directory. */
-/** 
- * *  @file _index.sass 
- * *  @description  Loads all sass files or subdirectory indices in its directory.
- * *  @directory  Contains a library of SASS functions  */
 /* Scales typography for any screen size. h/t https://www.madebymike.com.au/writing/precise-control-responsive-typography/
  * and Indrek Paas https://www.sassmeister.com/gist/7f22e44ace49b5124eec
  *
@@ -572,10 +547,6 @@
  * $max_size: Maximum font size in em or rem
  * $min_viewport_width: Sets the lower bound breakpoint to stop scaling. E.g. map.get($breakpoints,'med')
  * */
-/** 
- * *  @file _index.sass 
- * *  @description  Loads all sass files or subdirectory indices in its directory.
- * *  @directory  Contains a library of SASS functions  */
 /**
  * * @file _font_size.sass
  * * @category 20_typography
@@ -623,9 +594,6 @@
  * @description  Creates a standard transition property based on configuration values. */
 /* @file index.sass 
  * @description  Loads all sass files or subdirectory indices in its directory. */
-/* @folder 10_layout/00_core
- * @file _index.sass 
- * @description  Loads all sass files or subdirectory indices in its directory. */
 /**
  * * @file _toolkit.sass
  * * @description Flattened access point for every configuration variable, function, and mixin
@@ -649,15 +617,6 @@
  * med: 800px
  * tall: 1024px // iPad
  * xtall: 1200px */
-/* @folder 20_colour/00_core
- * @file _index.sass 
- * @description  Loads all sass files or subdirectory indices in its directory. */
-/* @file index.sass 
- * @description  Loads all sass files or subdirectory indices in its directory. */
-/* @file index.sass 
- * @description  Loads all sass files or subdirectory indices in its directory. */
-/* @file index.sass 
- * @description  Loads all sass files or subdirectory indices in its directory. */
 /* @file _index.sass 
  * @theme LOCAL
  * @description  Loads SASS files for local theme. */
@@ -667,8 +626,6 @@
 /* @file _index.sass 
  * @theme Local
  * @description  Loads SASS files for local theme. */
-/* @file index.sass 
- * @description  Loads all sass files or subdirectory indices in its directory. */
 @keyframes build {
   from {
     opacity: 0;
@@ -1558,14 +1515,8 @@ input[type=reset]:hover, input[type=reset]:focus, input[type=reset]:active {
  * @category 40_ui
  * @group a_components
  * @description  Loads all sass files or subdirectory indices in its directory. */
-/** 
- * *  @file _index.sass 
- * *  @description  Loads all sass files or subdirectory indices in its directory. */
 /* @file index.sass 
  * @description  Loads all sass files or subdirectory indices in its directory. */
-/** 
- * *  @file _index.sass 
- * *  @description  Loads all sass files or subdirectory indices in its directory. */
 /* * Defines a common set of rules for form elements.
  * * Definitions are set in a_core/10_Definitions/_forms.sass
  * */
@@ -5651,9 +5602,6 @@ li ul, li ol {
 /* @file _index.sass 
  * @theme LOCAL
  * @description  Loads SASS files for local theme. */
-/** 
- * *  @file _index.sass 
- * *  @description  Loads all sass files or subdirectory indices in its directory. */
 .scroll-down {
   margin: 1.9rem 0;
   width: 4.503669926rem;
