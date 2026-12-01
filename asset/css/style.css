@@ -7753,6 +7753,9 @@ main .quotation blockquote > * {
 .universal-viewer.viewer .iiif-metadata-component .groups .group .items .item .label {
   color: #FFFFFF !important;
 }
+.universal-viewer.viewer .uv-iiif-extension-host.uv-pdf-extension .headerPanel .searchText {
+  color: #1D2C27;
+}
 .universal-viewer.viewer a,
 .universal-viewer.viewer a:hover,
 .universal-viewer.viewer .iiif-metadata-component .groups .group .items .item .value a.toggle.more,
